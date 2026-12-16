@@ -6,9 +6,9 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: JavaScript, Kotlin, Python, Swift, HTML, CSS, Handlebars, Android, Jetpack Compose, Room, Retrofit, Coroutines, Media3, Coil, Vico, Apache POI, PWA, React 18, Vite, Node.js, Express, Vercel Functions, PocketBase, SQLite, Upstash Redis, Vercel KV, Vercel Blob, JSON files, Vercel, Resend, Nodemailer, GitHub API, whatsapp-web.js, Docker, Compose, Nginx, Gradle, npm, Git, node:test, JUnit, Espresso, Publii, WordPress, build123d, 3MF / 3D print, ESP32, Claude Code, Skills &amp; hooks, Plugins, MCP"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 7 commits, 0 PRs, 0 issues, 0 stars, 2 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 72%, JavaScript 17%, CSS 10%, XSLT 1%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Stats: 8 commits, 0 PRs, 0 issues, 0 stars, 2 repos"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Languages: HTML 63%, JavaScript 27%, CSS 9%, XSLT 1%"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 9 in the last year, current streak 1 day, longest streak 1 day (Oct 22, 2026)."></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contributions: 10 in the last year, current streak 2 days, longest streak 2 days (Dec 15, 2026 - Dec 16, 2026)."></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
 
