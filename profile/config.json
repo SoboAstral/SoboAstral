@@ -1,0 +1,340 @@
+{
+  "username": "SoboAstral",
+  "name": "Soboz",
+  "role": "Software Engineering Student who builds several personal and professional projects",
+  "location": "Naples, Italy",
+  "photo": "profile/photo.png",
+  "photoCrop": null,
+  "about": [
+    {
+      "message": "Learning basic electronics",
+      "date": "this week"
+    },
+    {
+      "message": "Started building projects for fun",
+      "date": "almost 2 years ago"
+    }
+  ],
+  "stack": [
+    {
+      "category": "Languages",
+      "items": [
+        {
+          "name": "JavaScript",
+          "icon": "javascript"
+        },
+        {
+          "name": "Kotlin",
+          "icon": "kotlin"
+        },
+        {
+          "name": "Python",
+          "icon": "python"
+        },
+        {
+          "name": "Swift",
+          "icon": "swift"
+        },
+        {
+          "name": "HTML",
+          "icon": "html5"
+        },
+        {
+          "name": "CSS",
+          "icon": "css"
+        },
+        {
+          "name": "Handlebars",
+          "icon": "handlebarsdotjs"
+        }
+      ]
+    },
+    {
+      "category": "Mobile",
+      "items": [
+        {
+          "name": "Android",
+          "icon": "android"
+        },
+        {
+          "name": "Jetpack Compose",
+          "icon": "jetpackcompose"
+        },
+        {
+          "name": "Room",
+          "line": "database"
+        },
+        {
+          "name": "Retrofit",
+          "line": "plug"
+        },
+        {
+          "name": "Coroutines",
+          "line": "flow"
+        },
+        {
+          "name": "Media3",
+          "line": "play"
+        },
+        {
+          "name": "Coil",
+          "line": "image"
+        },
+        {
+          "name": "Vico",
+          "line": "chart"
+        },
+        {
+          "name": "Apache POI",
+          "line": "sheet"
+        }
+      ]
+    },
+    {
+      "category": "Frontend",
+      "items": [
+        {
+          "name": "PWA",
+          "icon": "pwa"
+        },
+        {
+          "name": "React 18",
+          "icon": "react"
+        },
+        {
+          "name": "Vite",
+          "icon": "vite"
+        }
+      ]
+    },
+    {
+      "category": "Backend",
+      "items": [
+        {
+          "name": "Node.js",
+          "icon": "nodedotjs"
+        },
+        {
+          "name": "Express",
+          "icon": "express"
+        },
+        {
+          "name": "Vercel Functions",
+          "icon": "vercel"
+        },
+        {
+          "name": "PocketBase",
+          "icon": "pocketbase"
+        }
+      ]
+    },
+    {
+      "category": "Data",
+      "items": [
+        {
+          "name": "SQLite",
+          "icon": "sqlite"
+        },
+        {
+          "name": "Upstash Redis",
+          "icon": "upstash"
+        },
+        {
+          "name": "Vercel KV",
+          "icon": "redis"
+        },
+        {
+          "name": "Vercel Blob",
+          "line": "box"
+        },
+        {
+          "name": "JSON files",
+          "icon": "json"
+        }
+      ]
+    },
+    {
+      "category": "Services",
+      "items": [
+        {
+          "name": "Vercel",
+          "icon": "vercel"
+        },
+        {
+          "name": "Resend",
+          "icon": "resend"
+        },
+        {
+          "name": "Nodemailer",
+          "line": "mail"
+        },
+        {
+          "name": "GitHub API",
+          "icon": "github"
+        },
+        {
+          "name": "whatsapp-web.js",
+          "icon": "whatsapp"
+        }
+      ]
+    },
+    {
+      "category": "DevOps",
+      "items": [
+        {
+          "name": "Docker",
+          "icon": "docker"
+        },
+        {
+          "name": "Compose",
+          "icon": "docker"
+        },
+        {
+          "name": "Nginx",
+          "icon": "nginx"
+        },
+        {
+          "name": "Gradle",
+          "icon": "gradle"
+        },
+        {
+          "name": "npm",
+          "icon": "npm"
+        },
+        {
+          "name": "Git",
+          "icon": "git"
+        }
+      ]
+    },
+    {
+      "category": "Testing",
+      "items": [
+        {
+          "name": "node:test",
+          "icon": "nodedotjs"
+        },
+        {
+          "name": "JUnit",
+          "icon": "junit5"
+        },
+        {
+          "name": "Espresso",
+          "line": "test"
+        }
+      ]
+    },
+    {
+      "category": "CMS",
+      "items": [
+        {
+          "name": "Publii",
+          "line": "pen"
+        },
+        {
+          "name": "WordPress",
+          "icon": "wordpress"
+        }
+      ]
+    },
+    {
+      "category": "CAD / hardware",
+      "items": [
+        {
+          "name": "build123d",
+          "line": "cube"
+        },
+        {
+          "name": "3MF / 3D print",
+          "line": "printer"
+        },
+        {
+          "name": "ESP32",
+          "icon": "espressif"
+        }
+      ]
+    },
+    {
+      "category": "Claude Code",
+      "items": [
+        {
+          "name": "Claude Code",
+          "icon": "claude"
+        },
+        {
+          "name": "Skills & hooks",
+          "line": "bolt"
+        },
+        {
+          "name": "Plugins",
+          "line": "puzzle"
+        },
+        {
+          "name": "MCP",
+          "icon": "modelcontextprotocol"
+        }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Chambara Manager",
+      "description": "Management software for Chambarà.",
+      "language": "JavaScript",
+      "tags": [
+        "management",
+        "web"
+      ]
+    },
+    {
+      "name": "Aige",
+      "description": "Official website of Aige.",
+      "language": "JavaScript",
+      "tags": [
+        "website"
+      ],
+      "url": "https://www.aigenapoli.com/"
+    },
+    {
+      "name": "ParthenopeViva",
+      "description": "Official website of the ParthenopeViva project.",
+      "language": "JavaScript",
+      "tags": [
+        "website"
+      ],
+      "url": "https://parthenope.aigenapoli.com/"
+    },
+    {
+      "name": "Password Vault",
+      "description": "Offline password vault for Android.",
+      "language": "Kotlin",
+      "tags": [
+        "android",
+        "offline",
+        "security"
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": "Instagram",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/f.cocozz/"
+    },
+    {
+      "label": "GitHub",
+      "icon": "github",
+      "url": "https://github.com/SoboAstral"
+    },
+    {
+      "label": "LinkedIn",
+      "line": "linkedin",
+      "url": "https://www.linkedin.com/in/francescococozza/"
+    },
+    {
+      "label": "Email",
+      "line": "mail",
+      "url": "mailto:cocozza.f00@gmail.com"
+    }
+  ]
+}
