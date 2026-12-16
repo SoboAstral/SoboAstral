@@ -327,6 +327,11 @@
       "label": "Email",
       "line": "mail",
       "url": "mailto:cocozza.f00@gmail.com"
+    },
+    {
+      "label": "Board Repo",
+      "line": "chip",
+      "url": "https://boardrepo.com/soboz"
     }
   ]
 }

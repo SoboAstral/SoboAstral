@@ -156,6 +156,7 @@ const LINE = {
   box: 'M3 7l9-4 9 4-9 4zM3 7v10l9 4 9-4V7M12 11v10',
   linkedin: 'M3 3h18v18H3zM7 10v7M7 7v.01M11 17v-7M11 13a3 3 0 0 1 6 0v4',
   pin: 'M12 22s-7-7-7-12a7 7 0 0 1 14 0c0 5-7 12-7 12zM12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6z',
+  chip: 'M7 7h10v10H7zM10 10h4v4h-4zM9 3v4M15 3v4M9 17v4M15 17v4M3 9h4M3 15h4M17 9h4M17 15h4',
 };
 
 function icon(spec, x, y, size, color) {
@@ -548,7 +549,8 @@ const readme = [
   pic('projects', '100%'),
   ...Array.from({ length: Math.ceil(config.projects.length / 2) }, (_, r) => config.projects.slice(r * 2, r * 2 + 2)
     .map((p, k) => linked(p.url, `project-${r * 2 + k + 1}`, '49%')).join(' ')),
-  config.links.map((l, i) => linked(l.url, `link-${i + 1}`, '23%')).join(' '),
+  // 4 links at 23% each; more links shrink so they stay on one row.
+  config.links.map((l, i) => linked(l.url, `link-${i + 1}`, `${Math.min(23, Math.floor(98 / config.links.length) - 1)}%`)).join(' '),
   pic('footer', '100%'),
 ].join('\n\n') + '\n';
 await writeFile(path('README.md'), readme);
