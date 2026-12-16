@@ -32,10 +32,6 @@
           "icon": "python"
         },
         {
-          "name": "Swift",
-          "icon": "swift"
-        },
-        {
           "name": "HTML",
           "icon": "html5"
         },
@@ -79,10 +75,6 @@
         {
           "name": "Coil",
           "line": "image"
-        },
-        {
-          "name": "Vico",
-          "line": "chart"
         },
         {
           "name": "Apache POI",
